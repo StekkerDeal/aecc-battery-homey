@@ -33,14 +33,14 @@
     "@eslint/js": "^10.0.1",
     "@tsconfig/node22": "^22.0.7",
     "@types/homey": "npm:homey-apps-sdk-v3-types@^0.3.12",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
-    "homey": "^4.6.3",
+    "eslint-config-prettier": "^10.1.9",
+    "homey": "^4.6.4",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.73.0",
+    "typescript-eslint": "^8.74.0",
     "vitest": "^5.0.3"
   }
 }
